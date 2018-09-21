@@ -1,4 +1,4 @@
-# Fix File
+# Fix File via keybinding
 
 If you would prefer to bind the Fix File command to a keybinding, this can be accomplished by adding the following to your Keymap file:
 
@@ -6,6 +6,10 @@ If you would prefer to bind the Fix File command to a keybinding, this can be ac
 'atom-text-editor:not([mini])':
   'ctrl-alt-[': 'linter-eslint:fix-file'
 ```
+
+# Fix File via Command Palette
+Fix the current file by opening the Command Palette, and typing `eslint fix`
+
 
 # Toggle Fix On Save
 
